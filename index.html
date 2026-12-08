@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>파파스굿즈몰 — 아빠의 마음으로 고른 우리 아이 첫 셀렉트숍</title>
-<meta name="description" content="어린이집 준비물부터 초등 미술·교구, 육아생활용품까지 246가지 정품을 담은 파파스굿즈몰 쇼룸.">
+<meta name="description" content="어린이집 준비물부터 초등 미술·교구, 육아생활용품까지 266가지 정품을 담은 파파스굿즈몰 쇼룸.">
 <meta property="og:title" content="파파스굿즈몰 — 아빠의 마음으로 고른 우리 아이 첫 셀렉트숍">
-<meta property="og:description" content="어린이집 준비물부터 초등 미술·교구, 육아생활용품까지 246가지 정품을 담았습니다.">
+<meta property="og:description" content="어린이집 준비물부터 초등 미술·교구, 육아생활용품까지 266가지 정품을 담았습니다.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://papasgoodsmall.github.io/">
 <meta property="og:site_name" content="파파스굿즈몰">
@@ -17,7 +17,7 @@
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="파파스굿즈몰 — 아빠의 마음으로 고른 우리 아이 첫 셀렉트숍">
-<meta name="twitter:description" content="어린이집 준비물부터 초등 미술·교구, 육아생활용품까지 246가지 정품을 담은 파파스굿즈몰 쇼룸.">
+<meta name="twitter:description" content="어린이집 준비물부터 초등 미술·교구, 육아생활용품까지 266가지 정품을 담은 파파스굿즈몰 쇼룸.">
 <meta name="twitter:image" content="https://papasgoodsmall.github.io/insta-promo-01.jpg">
 <style>
   :root {
@@ -309,7 +309,7 @@
         <div class="hero-body">
           <span class="brand-pill">🧸 PAPA'S GOODS MALL</span>
           <h1>아빠의 마음으로 고른<br>우리 아이 첫 셀렉트숍</h1>
-          <p class="hero-sub">어린이집 준비물부터 초등 미술·교구, 육아생활용품까지 246가지 정품을 담았습니다.</p>
+          <p class="hero-sub">어린이집 준비물부터 초등 미술·교구, 육아생활용품까지 266가지 정품을 담았습니다.</p>
           <div class="trust-row">
             <span class="trust-chip">🛡️ KC·식검 정품 엄선</span>
             <span class="trust-chip">🚚 같은 공급사 합배송</span>
@@ -350,19 +350,19 @@
     <div class="controls">
       <input id="q" class="search-box" type="search" placeholder="찾으시는 상품 검색 (예: 식판, 스케치북, 매트, 텀블러)">
       <div class="tabs" id="tabs">
-        <button class="tab active" data-cat="all">전체 246</button>
-        <button class="tab" data-cat="art">🎨 미술·교구 124</button>
-        <button class="tab" data-cat="dish">🍽️ 식기·물병 66</button>
-        <button class="tab" data-cat="life">🧸 육아·생활 56</button>
-        <button class="tab" data-cat="bundle">🚚 합배송 모음 9</button>
+        <button class="tab active" data-cat="all">전체 266</button>
+        <button class="tab" data-cat="art">🎨 미술·교구 136</button>
+        <button class="tab" data-cat="dish">🍽️ 식기·물병 73</button>
+        <button class="tab" data-cat="life">🧸 육아·생활 57</button>
+        <button class="tab" data-cat="bundle">🚚 합배송 모음 29</button>
       </div>
     </div>
 
-    <div class="count-bar" id="countBar">전체 246개 상품</div>
+    <div class="count-bar" id="countBar">전체 266개 상품</div>
     <p class="overlap-note">
-      <strong>🚚 합배송 모음 9개는 따로 있는 상품이 아니에요.</strong>
+      <strong>🚚 합배송 모음 29개는 따로 있는 상품이 아니에요.</strong>
       미술·교구·식기·물병 안의 상품 중 같은 공급사에서 오는 9개를 모아 둔 것이라,
-      124 + 66 + 56 = <strong>246개</strong>에 이미 포함되어 있습니다. 같은 공급사 상품을 함께 담으면 배송비가 한 번만 나갑니다.
+      136 + 73 + 57 = <strong>266개</strong>에 이미 포함되어 있습니다. 같은 공급사 상품을 함께 담으면 배송비가 한 번만 나갑니다.
     </p>
     <section class="grid" id="grid"></section>
   </div>
@@ -373,30 +373,42 @@
 
 <script>
 const ITEMS = [
-  // 🎨 미술·교구 124,
-  { id: "13933632804", name: "색연필 12색 포켓몬 캐릭터 어린이 색연필 세트", price: "12,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 인증", isNew: true },
-  { id: "13933632805", name: "LOL 슬라이더 색연필 12색 세트 초등 학용품", price: "12,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 비대상", isNew: true },
-  { id: "13933632806", name: "사인펜 12색 세트 어린이 색칠놀이 미술 문구", price: "13,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 비대상", isNew: true },
-  { id: "13933632807", name: "동아 크레파스 12색 세트 유아 어린이 크레용", price: "13,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 인증", isNew: true },
-  { id: "13933632808", name: "수채화 물감 세트 어린이 미술 물감놀이", price: "12,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 인증", isNew: true },
-  { id: "13933632809", name: "스케치북 8절 200g 21매 미술학원 수채화용지", price: "13,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 비대상", isNew: true },
-  { id: "13933632810", name: "욕실 크레용 12색 물로 지워지는 목욕놀이 크레용", price: "12,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 비대상", isNew: true },
-  { id: "13933632811", name: "B6 제본 노트 5권 세트 랜덤 미니 공책", price: "12,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 비대상", isNew: true },
-  { id: "13933632812", name: "독서록 일기장 넓은칸 노트 3권 세트 저학년", price: "13,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 인증", isNew: true },
-  { id: "13933632813", name: "신학기 학용품 선물 세트 입학 문구세트", price: "13,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 비대상", isNew: true },
-  { id: "13933632814", name: "헬로키티 미니 스테이플러 캐릭터 문구", price: "12,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 비대상", isNew: true },
-  { id: "13933632815", name: "화이트보드 마카펜 보드마카 지우개 세트", price: "12,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 비대상", isNew: true },
-  { id: "13933632816", name: "하트 자석 홀더 4개입 메모 자석 자석홀더", price: "12,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 비대상", isNew: true },
-  { id: "13933632817", name: "걸이형 클립보드 컬러 클립보드 서류 정리", price: "13,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 비대상", isNew: true },
-  { id: "13933632818", name: "캐릭터 쿠션 스티커 유아 스티커북 꾸미기 놀이", price: "12,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 인증", isNew: true },
-  { id: "13933632819", name: "놀이 스티커 공룡 유아 스티커 놀이북", price: "13,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 인증", isNew: true },
-  { id: "13933632820", name: "놀이 스티커 동물 유아 스티커 놀이북", price: "13,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 인증", isNew: true },
-  { id: "13933632879", name: "미니 가방 스티커 어린이 스티커북 유아 놀이", price: "13,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 인증", isNew: true },
-  { id: "13933632880", name: "예절 교육 스티커북 유아 놀이책 스티커놀이", price: "13,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 인증", isNew: true },
-  { id: "13933632882", name: "캐릭터 스티커북 미니 스티커 모으기 키티", price: "12,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 인증", isNew: true },
-  { id: "13933632883", name: "학습 스티커 숫자 모양 유아 스티커 놀이", price: "14,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 인증", isNew: true },
-  { id: "13933632884", name: "메탈 책갈피 클립 북마크 책갈피 세트", price: "13,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 비대상", isNew: true },
-  { id: "13933634989", name: "테이블 축구 보드게임 실내축구 어린이 보드게임", price: "12,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 인증", isNew: true },
+  { id: "13933866943", name: "펜텔 브러시사인펜 6색 세트 (SES15C-6STC)", price: "15,900원", ship: "배송비 3,000원", cat: "art", bundle: true, isNew: true },
+  { id: "13933859943", name: "가꿈 세계지도 놀이꾸러미 (NO.329)", price: "14,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 인증", bundle: true, isNew: true },
+  { id: "13933862275", name: "학산문화사 쥬얼스타 캐치 티니핑 네일스티커 (체리핑)", price: "4,500원", ship: "배송비 3,000원", cat: "art", badge: "KC 인증", bundle: true, isNew: true },
+  { id: "13933859944", name: "인디고 캘린더 2027 어린이 24절기 데스크 달력", price: "9,900원", ship: "배송비 3,000원", cat: "art", bundle: true, isNew: true },
+  { id: "13933859945", name: "인디고 혼자공부 세계사 지도 노트 B5 (세계지도) (핑크)", price: "5,900원", ship: "배송비 3,000원", cat: "art", bundle: true, isNew: true },
+  { id: "13933862276", name: "대원키즈 먼작귀 치이카와 스티커미니북", price: "5,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 인증", bundle: true, isNew: true },
+  { id: "13933862277", name: "학산문화사 포켓몬스티커북 (팬시타임)", price: "6,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 인증", bundle: true, isNew: true },
+  { id: "13933859946", name: "인디고 캘린더 2027 빨간머리앤 A4 데스크 달력", price: "10,900원", ship: "배송비 3,000원", cat: "art", bundle: true, isNew: true },
+  { id: "13933859947", name: "인디고 혼자공부 한국사 지도 노트 B5 (한국지도) (민트)", price: "5,900원", ship: "배송비 3,000원", cat: "art", bundle: true, isNew: true },
+  { id: "13933859948", name: "모닝글로리 일기장 3년일기장 ver.2 (네이비)", price: "9,900원", ship: "배송비 3,000원", cat: "art", bundle: true, isNew: true },
+  { id: "13933859949", name: "인디고 일기장 자문자답 감정일기 오늘기분 한문장 (6개월용) (고마워 핑크)", price: "9,900원", ship: "배송비 3,000원", cat: "art", bundle: true, isNew: true },
+  { id: "13933859950", name: "동아 문구세트 애니오피스 필기구 세트", price: "4,900원", ship: "배송비 3,000원", cat: "art", bundle: true, isNew: true },
+  // 🎨 미술·교구 136,
+  { id: "13933632804", name: "색연필 12색 포켓몬 캐릭터 어린이 색연필 세트", price: "12,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 인증" },
+  { id: "13933632805", name: "LOL 슬라이더 색연필 12색 세트 초등 학용품", price: "12,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 비대상" },
+  { id: "13933632806", name: "사인펜 12색 세트 어린이 색칠놀이 미술 문구", price: "13,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 비대상" },
+  { id: "13933632807", name: "동아 크레파스 12색 세트 유아 어린이 크레용", price: "13,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 인증" },
+  { id: "13933632808", name: "수채화 물감 세트 어린이 미술 물감놀이", price: "12,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 인증" },
+  { id: "13933632809", name: "스케치북 8절 200g 21매 미술학원 수채화용지", price: "13,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 비대상" },
+  { id: "13933632810", name: "욕실 크레용 12색 물로 지워지는 목욕놀이 크레용", price: "12,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 비대상" },
+  { id: "13933632811", name: "B6 제본 노트 5권 세트 랜덤 미니 공책", price: "12,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 비대상" },
+  { id: "13933632812", name: "독서록 일기장 넓은칸 노트 3권 세트 저학년", price: "13,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 인증" },
+  { id: "13933632813", name: "신학기 학용품 선물 세트 입학 문구세트", price: "13,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 비대상" },
+  { id: "13933632814", name: "헬로키티 미니 스테이플러 캐릭터 문구", price: "12,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 비대상" },
+  { id: "13933632815", name: "화이트보드 마카펜 보드마카 지우개 세트", price: "12,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 비대상" },
+  { id: "13933632816", name: "하트 자석 홀더 4개입 메모 자석 자석홀더", price: "12,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 비대상" },
+  { id: "13933632817", name: "걸이형 클립보드 컬러 클립보드 서류 정리", price: "13,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 비대상" },
+  { id: "13933632818", name: "캐릭터 쿠션 스티커 유아 스티커북 꾸미기 놀이", price: "12,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 인증" },
+  { id: "13933632819", name: "놀이 스티커 공룡 유아 스티커 놀이북", price: "13,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 인증" },
+  { id: "13933632820", name: "놀이 스티커 동물 유아 스티커 놀이북", price: "13,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 인증" },
+  { id: "13933632879", name: "미니 가방 스티커 어린이 스티커북 유아 놀이", price: "13,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 인증" },
+  { id: "13933632880", name: "예절 교육 스티커북 유아 놀이책 스티커놀이", price: "13,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 인증" },
+  { id: "13933632882", name: "캐릭터 스티커북 미니 스티커 모으기 키티", price: "12,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 인증" },
+  { id: "13933632883", name: "학습 스티커 숫자 모양 유아 스티커 놀이", price: "14,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 인증" },
+  { id: "13933632884", name: "메탈 책갈피 클립 북마크 책갈피 세트", price: "13,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 비대상" },
+  { id: "13933634989", name: "테이블 축구 보드게임 실내축구 어린이 보드게임", price: "12,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 인증" },
   { id: "13933571499", name: "캐리어 네임택 이름스티커 어린이집 이름표 어린이 네임스티커", price: "12,900원", ship: "배송비 3,000원", cat: "art" },
   { id: "13933571500", name: "시크릿쥬쥬 롤 색칠 스티커 유아 캐릭터 칭찬스티커", price: "13,900원", ship: "배송비 3,000원", cat: "art" },
   { id: "13933571501", name: "컬러 원형 스티커 60매 세트 골드 칭찬 표시 스티커", price: "14,900원", ship: "배송비 3,000원", cat: "art" },
@@ -499,18 +511,25 @@ const ITEMS = [
   { id: "13929539029", name: "항공점퍼 아동 미술가운 (카키) 전신 방수 놀이복 유아 어린이 그림 미술 앞치마", price: "24,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 인증", bundle: true },
   { id: "13929292508", name: "미술 준비물 3종 세트 (8절 스케치북 + 파버카스텔 4B 연필 + 지우개)", price: "8,000원", ship: "배송비 4,000원", cat: "art", badge: "직접 포장·발송" },
 
-  // 🍽️ 식기·물병 66,
-  { id: "13933632886", name: "스텐 수저세트 7color 스테인리스 숟가락 젓가락", price: "13,900원", ship: "배송비 3,000원", cat: "dish", badge: "식검 완료", isNew: true },
-  { id: "13933632887", name: "북극곰 각인 수저세트 귀여운 숟가락 젓가락", price: "11,900원", ship: "배송비 2,500원", cat: "dish", badge: "식검 완료", isNew: true },
-  { id: "13933632888", name: "라운드 루프 트라이탄 물병 어린이 물통", price: "12,900원", ship: "배송비 3,000원", cat: "dish", badge: "식검 완료", isNew: true },
-  { id: "13933632889", name: "옥수수 빨대컵 유아 빨대 물컵 휴대용", price: "12,900원", ship: "배송비 3,000원", cat: "dish", badge: "식검 완료", isNew: true },
-  { id: "13933632890", name: "옥수수 간식접시 어린이 간식 그릇", price: "13,900원", ship: "배송비 3,000원", cat: "dish", badge: "식검 완료", isNew: true },
-  { id: "13933632891", name: "옥수수 수저케이스 유치원 수저통 소", price: "12,900원", ship: "배송비 3,000원", cat: "dish", badge: "식검 완료", isNew: true },
-  { id: "13933632892", name: "유아용 스푼 5개 세트 어린이 숟가락", price: "13,900원", ship: "배송비 3,000원", cat: "dish", badge: "식검 완료", isNew: true },
-  { id: "13933632893", name: "캐릭터 젓가락 유아 연습 젓가락 세트", price: "13,900원", ship: "배송비 3,000원", cat: "dish", badge: "식검 완료", isNew: true },
-  { id: "13933632894", name: "옥수수 스푼포크 세트 유아 수저 세트", price: "13,900원", ship: "배송비 3,000원", cat: "dish", badge: "식검 완료", isNew: true },
-  { id: "13933632895", name: "옥수수볼 이유식 그릇 유아 식기", price: "13,900원", ship: "배송비 3,000원", cat: "dish", badge: "식검 완료", isNew: true },
-  { id: "13933632896", name: "유아 연습젓가락 오른손 교정 젓가락", price: "14,900원", ship: "배송비 3,000원", cat: "dish", badge: "식검 완료", isNew: true },
+  { id: "13933866945", name: "스케이터 간식꽂이 헬로키티 다용도 간식꽂이 4P", price: "5,900원", ship: "배송비 3,000원", cat: "dish", badge: "식검 완료", bundle: true, isNew: true },
+  { id: "13933866946", name: "스케이터 간식꽂이 쿠로미 다용도 간식꽂이 4P", price: "5,900원", ship: "배송비 3,000원", cat: "dish", badge: "식검 완료", bundle: true, isNew: true },
+  { id: "13933866947", name: "스케이터 멜라민컵 스누피 쿠키 270ml (양치컵 겸용)", price: "8,900원", ship: "배송비 3,000원", cat: "dish", badge: "식검 완료", bundle: true, isNew: true },
+  { id: "13933866948", name: "스케이터 아기컵 토미카 핸들컵 200ml 2P 세트", price: "10,900원", ship: "배송비 3,000원", cat: "dish", badge: "식검 완료", bundle: true, isNew: true },
+  { id: "13933866949", name: "스케이터 빨대컵 한교동 스트로 텀블러 3P 세트 320ml", price: "10,900원", ship: "배송비 3,000원", cat: "dish", badge: "식검 완료", bundle: true, isNew: true },
+  { id: "13933866950", name: "스케이터 도시락통 짱구는 못말려 파스텔 원형 2단 (포크 포함)", price: "9,900원", ship: "배송비 3,000원", cat: "dish", badge: "식검 완료", bundle: true, isNew: true },
+  { id: "13933866951", name: "스케이터 보냉팩 피너츠 컬러즈 밴드형 아이스팩", price: "5,900원", ship: "배송비 3,000원", cat: "dish", bundle: true, isNew: true },
+  // 🍽️ 식기·물병 73,
+  { id: "13933632886", name: "스텐 수저세트 7color 스테인리스 숟가락 젓가락", price: "13,900원", ship: "배송비 3,000원", cat: "dish", badge: "식검 완료" },
+  { id: "13933632887", name: "북극곰 각인 수저세트 귀여운 숟가락 젓가락", price: "11,900원", ship: "배송비 2,500원", cat: "dish", badge: "식검 완료" },
+  { id: "13933632888", name: "라운드 루프 트라이탄 물병 어린이 물통", price: "12,900원", ship: "배송비 3,000원", cat: "dish", badge: "식검 완료" },
+  { id: "13933632889", name: "옥수수 빨대컵 유아 빨대 물컵 휴대용", price: "12,900원", ship: "배송비 3,000원", cat: "dish", badge: "식검 완료" },
+  { id: "13933632890", name: "옥수수 간식접시 어린이 간식 그릇", price: "13,900원", ship: "배송비 3,000원", cat: "dish", badge: "식검 완료" },
+  { id: "13933632891", name: "옥수수 수저케이스 유치원 수저통 소", price: "12,900원", ship: "배송비 3,000원", cat: "dish", badge: "식검 완료" },
+  { id: "13933632892", name: "유아용 스푼 5개 세트 어린이 숟가락", price: "13,900원", ship: "배송비 3,000원", cat: "dish", badge: "식검 완료" },
+  { id: "13933632893", name: "캐릭터 젓가락 유아 연습 젓가락 세트", price: "13,900원", ship: "배송비 3,000원", cat: "dish", badge: "식검 완료" },
+  { id: "13933632894", name: "옥수수 스푼포크 세트 유아 수저 세트", price: "13,900원", ship: "배송비 3,000원", cat: "dish", badge: "식검 완료" },
+  { id: "13933632895", name: "옥수수볼 이유식 그릇 유아 식기", price: "13,900원", ship: "배송비 3,000원", cat: "dish", badge: "식검 완료" },
+  { id: "13933632896", name: "유아 연습젓가락 오른손 교정 젓가락", price: "14,900원", ship: "배송비 3,000원", cat: "dish", badge: "식검 완료" },
   { id: "13933571604", name: "스테인리스 빨대 5종 세트 스텐 빨대 청소솔 포함", price: "14,900원", ship: "배송비 3,000원", cat: "dish" },
   { id: "13933542899", name: "스케이터 헬로키티 핸들컵 200ml 2P 세트 유아 어린이컵", price: "16,900원", ship: "배송비 3,000원", cat: "dish" },
   { id: "13933542900", name: "스케이터 시나모롤 핸들컵 200ml 2P 세트 유아 아기컵", price: "16,900원", ship: "배송비 3,000원", cat: "dish" },
@@ -567,21 +586,22 @@ const ITEMS = [
   { id: "13929562930", name: "어린이 빨대 물병 500ml 애니멀 키즈 물병 유아 어린이집 물통", price: "11,900원", ship: "배송비 3,000원", cat: "dish", badge: "식품용 기구" },
   { id: "13929546914", name: "대코 실리콘 꼬꼬 흡착식판 5구 이유식 유아 옐로우 블루", price: "22,900원", ship: "배송비 3,000원", cat: "dish", badge: "국내산" },
 
-  // 🧸 육아·생활 56,
-  { id: "13933632897", name: "버블브러쉬 칫솔 10개입 치약코팅 칫솔", price: "13,900원", ship: "배송비 3,500원", cat: "life", badge: "KC 비대상", isNew: true },
-  { id: "13933632898", name: "니치 칫솔 10개입 부드러운 잇몸 칫솔 세트", price: "11,900원", ship: "배송비 2,500원", cat: "life", badge: "KC 비대상", isNew: true },
-  { id: "13933632899", name: "토끼 인테리어 북엔드 미니 책상 정리", price: "11,900원", ship: "배송비 3,000원", cat: "life", badge: "KC 비대상", isNew: true },
-  { id: "13933632928", name: "패턴 펜 트레이 책상 정리 트레이", price: "12,900원", ship: "배송비 3,000원", cat: "life", badge: "KC 비대상", isNew: true },
-  { id: "13933632929", name: "페그보드 블랙 타공판 책상 수납 정리", price: "12,900원", ship: "배송비 3,000원", cat: "life", badge: "KC 비대상", isNew: true },
-  { id: "13933632930", name: "아가드 도어스토퍼 문닫힘 방지 문고정", price: "12,900원", ship: "배송비 3,000원", cat: "life", badge: "KC 비대상", isNew: true },
-  { id: "13933632931", name: "현관 슬리퍼 거치대 신발 정리 보관함", price: "12,900원", ship: "배송비 3,000원", cat: "life", badge: "KC 비대상", isNew: true },
-  { id: "13933632932", name: "가꿈 네임텍 멀티텍 5개입 어린이 이름표", price: "13,900원", ship: "배송비 3,000원", cat: "life", badge: "KC 비대상", isNew: true },
-  { id: "13933632933", name: "아크릴 키링 귀여운 가방 참 책가방 키링", price: "13,900원", ship: "배송비 3,000원", cat: "life", badge: "KC 비대상", isNew: true },
-  { id: "13933632935", name: "포토카드 홀더 키링 포카 보관 액자", price: "13,900원", ship: "배송비 3,000원", cat: "life", badge: "KC 비대상", isNew: true },
-  { id: "13933632936", name: "실내화가방 신발주머니 조리개 방수 보조가방", price: "13,900원", ship: "배송비 3,000원", cat: "life", badge: "KC 비대상", isNew: true },
-  { id: "13933632937", name: "슈즈홀더 신발 정리대 신발장 정리", price: "13,900원", ship: "배송비 3,000원", cat: "life", badge: "KC 비대상", isNew: true },
-  { id: "13933632938", name: "책상정리함 데스크 오거나이저 다용도 수납", price: "14,900원", ship: "배송비 3,000원", cat: "life", badge: "KC 비대상", isNew: true },
-  { id: "13933632939", name: "매직크린 잎새 목욕 바구니 소", price: "14,900원", ship: "배송비 3,500원", cat: "life", badge: "KC 비대상", isNew: true },
+  { id: "13933859974", name: "가꿈 명찰 PP 목걸이 꽃게 (10개입) (NO.057)", price: "8,900원", ship: "배송비 3,000원", cat: "life", bundle: true, isNew: true },
+  // 🧸 육아·생활 57,
+  { id: "13933632897", name: "버블브러쉬 칫솔 10개입 치약코팅 칫솔", price: "13,900원", ship: "배송비 3,500원", cat: "life", badge: "KC 비대상" },
+  { id: "13933632898", name: "니치 칫솔 10개입 부드러운 잇몸 칫솔 세트", price: "11,900원", ship: "배송비 2,500원", cat: "life", badge: "KC 비대상" },
+  { id: "13933632899", name: "토끼 인테리어 북엔드 미니 책상 정리", price: "11,900원", ship: "배송비 3,000원", cat: "life", badge: "KC 비대상" },
+  { id: "13933632928", name: "패턴 펜 트레이 책상 정리 트레이", price: "12,900원", ship: "배송비 3,000원", cat: "life", badge: "KC 비대상" },
+  { id: "13933632929", name: "페그보드 블랙 타공판 책상 수납 정리", price: "12,900원", ship: "배송비 3,000원", cat: "life", badge: "KC 비대상" },
+  { id: "13933632930", name: "아가드 도어스토퍼 문닫힘 방지 문고정", price: "12,900원", ship: "배송비 3,000원", cat: "life", badge: "KC 비대상" },
+  { id: "13933632931", name: "현관 슬리퍼 거치대 신발 정리 보관함", price: "12,900원", ship: "배송비 3,000원", cat: "life", badge: "KC 비대상" },
+  { id: "13933632932", name: "가꿈 네임텍 멀티텍 5개입 어린이 이름표", price: "13,900원", ship: "배송비 3,000원", cat: "life", badge: "KC 비대상" },
+  { id: "13933632933", name: "아크릴 키링 귀여운 가방 참 책가방 키링", price: "13,900원", ship: "배송비 3,000원", cat: "life", badge: "KC 비대상" },
+  { id: "13933632935", name: "포토카드 홀더 키링 포카 보관 액자", price: "13,900원", ship: "배송비 3,000원", cat: "life", badge: "KC 비대상" },
+  { id: "13933632936", name: "실내화가방 신발주머니 조리개 방수 보조가방", price: "13,900원", ship: "배송비 3,000원", cat: "life", badge: "KC 비대상" },
+  { id: "13933632937", name: "슈즈홀더 신발 정리대 신발장 정리", price: "13,900원", ship: "배송비 3,000원", cat: "life", badge: "KC 비대상" },
+  { id: "13933632938", name: "책상정리함 데스크 오거나이저 다용도 수납", price: "14,900원", ship: "배송비 3,000원", cat: "life", badge: "KC 비대상" },
+  { id: "13933632939", name: "매직크린 잎새 목욕 바구니 소", price: "14,900원", ship: "배송비 3,500원", cat: "life", badge: "KC 비대상" },
   { id: "13933571577", name: "서랍 잠금장치 문열림방지 아기 안전장치", price: "12,900원", ship: "배송비 3,000원", cat: "life" },
   { id: "13933571602", name: "무당벌레 멀티 잠금밴드 유아 안전 가구 잠금장치", price: "18,900원", ship: "배송비 3,000원", cat: "life" },
   { id: "13933571603", name: "문열림방지 가구 잠금장치 4개입 캐비닛 도어락", price: "23,900원", ship: "배송비 3,000원", cat: "life" },
@@ -644,7 +664,7 @@ function render() {
     return catOk && qOk;
   });
   countBar.textContent = activeCat === "all" && !term
-    ? `전체 246개 상품`
+    ? `전체 266개 상품`
     : `표시 중 ${list.length}개 상품`;
   if (!list.length) {
     grid.innerHTML = `<p class="empty">찾으시는 상품이 없어요. 스토어에서 직접 검색해 보세요 → <a href="https://smartstore.naver.com/papasgoodsmall" target="_blank" rel="noopener">파파스굿즈몰</a></p>`;
