@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>파파스굿즈몰 — 아빠의 마음으로 고른 우리 아이 첫 셀렉트숍</title>
-<meta name="description" content="어린이집 준비물부터 초등 미술·교구, 육아생활용품까지 266가지 정품을 담은 파파스굿즈몰 쇼룸.">
+<meta name="description" content="어린이집 준비물부터 초등 미술·교구, 육아생활용품, 아기옷까지 279가지 정품을 담은 파파스굿즈몰 쇼룸.">
 <meta property="og:title" content="파파스굿즈몰 — 아빠의 마음으로 고른 우리 아이 첫 셀렉트숍">
-<meta property="og:description" content="어린이집 준비물부터 초등 미술·교구, 육아생활용품까지 266가지 정품을 담았습니다.">
+<meta property="og:description" content="어린이집 준비물부터 초등 미술·교구, 육아생활용품, 아기옷까지 279가지 정품을 담았습니다.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://papasgoodsmall.github.io/">
 <meta property="og:site_name" content="파파스굿즈몰">
@@ -17,7 +17,7 @@
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="파파스굿즈몰 — 아빠의 마음으로 고른 우리 아이 첫 셀렉트숍">
-<meta name="twitter:description" content="어린이집 준비물부터 초등 미술·교구, 육아생활용품까지 266가지 정품을 담은 파파스굿즈몰 쇼룸.">
+<meta name="twitter:description" content="어린이집 준비물부터 초등 미술·교구, 육아생활용품, 아기옷까지 279가지 정품을 담은 파파스굿즈몰 쇼룸.">
 <meta name="twitter:image" content="https://papasgoodsmall.github.io/insta-promo-01.jpg">
 <style>
   :root {
@@ -309,7 +309,7 @@
         <div class="hero-body">
           <span class="brand-pill">🧸 PAPA'S GOODS MALL</span>
           <h1>아빠의 마음으로 고른<br>우리 아이 첫 셀렉트숍</h1>
-          <p class="hero-sub">어린이집 준비물부터 초등 미술·교구, 육아생활용품까지 266가지 정품을 담았습니다.</p>
+          <p class="hero-sub">어린이집 준비물부터 초등 미술·교구, 육아생활용품, 아기옷까지 279가지 정품을 담았습니다.</p>
           <div class="trust-row">
             <span class="trust-chip">🛡️ KC·식검 정품 엄선</span>
             <span class="trust-chip">🚚 같은 공급사 합배송</span>
@@ -350,19 +350,20 @@
     <div class="controls">
       <input id="q" class="search-box" type="search" placeholder="찾으시는 상품 검색 (예: 식판, 스케치북, 매트, 텀블러)">
       <div class="tabs" id="tabs">
-        <button class="tab active" data-cat="all">전체 266</button>
-        <button class="tab" data-cat="art">🎨 미술·교구 136</button>
+        <button class="tab active" data-cat="all">전체 279</button>
+        <button class="tab" data-cat="art">🎨 미술·교구 134</button>
         <button class="tab" data-cat="dish">🍽️ 식기·물병 73</button>
         <button class="tab" data-cat="life">🧸 육아·생활 57</button>
+        <button class="tab" data-cat="kids">👕 아이옷·실내복 15</button>
         <button class="tab" data-cat="bundle">🚚 합배송 모음 29</button>
       </div>
     </div>
 
-    <div class="count-bar" id="countBar">전체 266개 상품</div>
+    <div class="count-bar" id="countBar">전체 279개 상품</div>
     <p class="overlap-note">
       <strong>🚚 합배송 모음 29개는 따로 있는 상품이 아니에요.</strong>
       미술·교구·식기·물병 안의 상품 중 같은 공급사에서 오는 29개를 모아 둔 것이라,
-      136 + 73 + 57 = <strong>266개</strong>에 이미 포함되어 있습니다. 같은 공급사 상품을 함께 담으면 배송비가 한 번만 나갑니다.
+      134 + 73 + 57 + 15 = <strong>279개</strong>에 이미 포함되어 있습니다. 같은 공급사 상품을 함께 담으면 배송비가 한 번만 나갑니다.
     </p>
     <section class="grid" id="grid"></section>
   </div>
@@ -476,9 +477,7 @@ const ITEMS = [
   { id: "13931755200", name: "산리오 슬림 필통 지퍼 필통 캐릭터 다용도 파우치 학용품", price: "6,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 비대상" },
   { id: "13931755199", name: "폼폼푸린 와이드 EVA 파우치 필통 산리오 대용량 필통", price: "23,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 비대상" },
   { id: "13931755198", name: "스탠딩 파우치 필통 동물 캐릭터 고양이 봉제 필통 2종", price: "11,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 비대상" },
-  { id: "13931755197", name: "리얼 은어 펜슬케이스 캐릭터 필통 초등학생 신학기 학용품", price: "10,900원", ship: "배송비 2,800원", cat: "art", badge: "KC 비대상" },
   { id: "13931755196", name: "마이멜로디 파우치 필통 연필통 산리오 캐릭터 필통 여아 신학기", price: "10,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 비대상" },
-  { id: "13931755195", name: "슬림 파우치 필통 블랙 봉제 필통 펜케이스 초등학생 신학기 문구", price: "8,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 비대상" },
   { id: "13931480785", name: "파버카스텔 색연필 24색 라운드 유성색연필 어린이 미술 학용품", price: "34,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 비대상" },
   { id: "13931480784", name: "수채색연필 12색 미니 지관 휴대용 어린이 미술 색연필", price: "11,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 비대상" },
   { id: "13931480783", name: "파버카스텔 색연필 12색 미니 지관 비밀의정원 미니어처 색칠", price: "30,900원", ship: "배송비 3,000원", cat: "art", badge: "KC 비대상" },
@@ -644,9 +643,26 @@ const ITEMS = [
   { id: "13929641911", name: "히키스 2중분리 남아 소변기세트 유아 배변훈련 소변기", price: "19,900원", ship: "배송비 3,000원", cat: "life", badge: "KC 인증" },
   { id: "13929620003", name: "국내산 어린이집 낮잠이불 세트 패드 베개솜 유아 침구", price: "49,900원", ship: "배송비 3,000원", cat: "life", badge: "국내산" },
   { id: "13929610367", name: "파크론 놀이방매트 1+1 200x140x1.0cm 국내산 롤 거실 복도 아기", price: "99,000원", ship: "무료배송", cat: "life", badge: "KC 인증" }
+
+  // 👕 아이옷·실내복 15,
+  { id: "13934464041", name: "미니멀코튼 순면 내의 메쉬 반팔 배냇우주복 52-66", price: "24,900원", ship: "배송비 3,000원", cat: "kids", badge: "KC 안전확인", isNew: true },
+  { id: "13934464040", name: "배냇 오아시스 긴팔 메쉬 신생아 내의 우주복 59-66", price: "21,900원", ship: "배송비 3,000원", cat: "kids", badge: "KC 안전확인", isNew: true },
+  { id: "13934464039", name: "드림큐티 순면 긴팔 배냇우주복 남아여아 52-66", price: "23,900원", ship: "배송비 3,000원", cat: "kids", badge: "KC 안전확인", isNew: true },
+  { id: "13934464038", name: "라벨크라운 남아여아 긴팔 배냇 우주복 52-66", price: "23,900원", ship: "배송비 3,000원", cat: "kids", badge: "KC 안전확인", isNew: true },
+  { id: "13934464037", name: "드림베베 배앓이방지 스냅 배냇저고리 실내복 59-90", price: "26,900원", ship: "배송비 3,000원", cat: "kids", badge: "KC 안전확인", isNew: true },
+  { id: "13934464036", name: "곰곰패치 순면 배냇저고리 긴바지 실내복 52-66", price: "25,900원", ship: "배송비 3,000원", cat: "kids", badge: "KC 안전확인", isNew: true },
+  { id: "13934464035", name: "배냇피쉬 반팔 내의 메쉬 바디슈트 신생아 5컬러", price: "22,900원", ship: "배송비 3,000원", cat: "kids", badge: "KC 안전확인", isNew: true },
+  { id: "13934464034", name: "모자쓴곰 아동 긴팔 배냇저고리 우주복 59-66", price: "19,900원", ship: "배송비 3,000원", cat: "kids", badge: "KC 안전확인", isNew: true },
+  { id: "13934464033", name: "부클베어 외출복 곰돌이 후드우주복 아동 66-90", price: "40,900원", ship: "배송비 3,000원", cat: "kids", badge: "KC 안전확인", isNew: true },
+  { id: "13934464032", name: "리본 포인트 카라 아동 우주복 0-24개월 2컬러", price: "24,900원", ship: "배송비 3,000원", cat: "kids", badge: "KC 안전확인", isNew: true },
+  { id: "13934464031", name: "차콜 페이스 곰 아동 우주복 유아 66-80", price: "30,900원", ship: "배송비 3,000원", cat: "kids", badge: "KC 안전확인", isNew: true },
+  { id: "13934464030", name: "플레이나랑 아동 외출복 남아 우주복 66-90", price: "28,900원", ship: "배송비 3,000원", cat: "kids", badge: "KC 안전확인", isNew: true },
+  { id: "13934464029", name: "트윙클 크라운 아동 우주복 유아 59-80 3컬러", price: "21,900원", ship: "배송비 3,000원", cat: "kids", badge: "KC 안전확인", isNew: true },
+  { id: "13934464028", name: "무드베어 순면 내의 배냇우주복 신생아 52-66 3디자인", price: "22,900원", ship: "배송비 3,000원", cat: "kids", badge: "KC 안전확인", isNew: true },
+  { id: "13934464027", name: "꼬미패치 순면 내의 긴팔 배냇우주복 신생아 52-66 4컬러", price: "21,900원", ship: "배송비 3,000원", cat: "kids", badge: "KC 안전확인", isNew: true }
 ];
 
-const CAT_LABEL = { art: "🎨 미술·교구", dish: "🍽️ 식기·물병", life: "🧸 육아·생활" };
+const CAT_LABEL = { art: "🎨 미술·교구", dish: "🍽️ 식기·물병", life: "🧸 육아·생활", kids: "👕 아이옷·실내복" };
 let activeCat = "all";
 const grid = document.getElementById("grid");
 const countBar = document.getElementById("countBar");
@@ -664,7 +680,7 @@ function render() {
     return catOk && qOk;
   });
   countBar.textContent = activeCat === "all" && !term
-    ? `전체 266개 상품`
+    ? `전체 279개 상품`
     : `표시 중 ${list.length}개 상품`;
   if (!list.length) {
     grid.innerHTML = `<p class="empty">찾으시는 상품이 없어요. 스토어에서 직접 검색해 보세요 → <a href="https://smartstore.naver.com/papasgoodsmall" target="_blank" rel="noopener">파파스굿즈몰</a></p>`;
