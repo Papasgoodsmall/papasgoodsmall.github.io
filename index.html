@@ -908,6 +908,9 @@ document.querySelector(".lookbook").addEventListener("click", e => {
   activeCat = cat;
   q.value = "";
   document.querySelectorAll(".tab").forEach(b => b.classList.toggle("active", b.dataset.cat === cat));
+  const tabs = document.querySelector(".tabs");
+  const tab = tabs.querySelector('.tab[data-cat="' + cat + '"]');
+  if (tab) tabs.scrollTo({ left: tab.offsetLeft - (tabs.clientWidth - tab.offsetWidth) / 2, behavior: "smooth" });
   render();
   document.querySelector(".controls").scrollIntoView({ behavior: "smooth", block: "start" });
 });
