@@ -135,25 +135,74 @@
     margin-bottom: 18px;
   }
   .look-card {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    font: inherit;
+    color: var(--text);
+    text-align: center;
+    cursor: pointer;
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: 16px;
     overflow: hidden;
     box-shadow: var(--shadow);
+    -webkit-tap-highlight-color: transparent;
+    transition: transform .12s ease, border-color .12s ease;
   }
-  .look-card img {
-    width: 100%;
-    aspect-ratio: 1 / 1;
-    object-fit: cover;
+  .look-card:active { transform: scale(.97); }
+  @media (hover: hover) {
+    .look-card:hover { border-color: var(--accent); }
+  }
+  /* 정사각형 고정: padding-top 으로 비율을 잡아 aspect-ratio 미지원 웹뷰에서도 1:1 */
+  .look-thumb {
     display: block;
+    position: relative;
+    width: 100%;
+    padding-top: 100%;
     background: var(--surface-soft);
   }
+  .look-thumb img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .look-thumb .look-emoji {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    line-height: 1;
+  }
+  .look-thumb.tile-warm { background: var(--warm-soft); }
+  .look-thumb.tile-accent { background: var(--accent-soft); }
   .look-cap {
-    padding: 8px 10px;
-    font-size: 12px;
-    font-weight: 600;
-    text-align: center;
+    display: block;
+    padding: 7px 5px 8px;
+    font-size: 11.5px;
+    font-weight: 700;
+    line-height: 1.25;
     color: var(--text);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .look-cap .n {
+    display: block;
+    margin-top: 1px;
+    font-size: 10px;
+    font-weight: 600;
+    color: var(--muted);
+  }
+  @media (max-width: 360px) {
+    .look-cap { font-size: 10.5px; padding: 6px 4px 7px; }
+    .look-cap .n { font-size: 9.5px; }
   }
   .controls {
     position: sticky;
@@ -323,28 +372,31 @@
       </div>
     </section>
 
-    <section class="lookbook">
-      <div class="look-card">
-        <picture>
-          <source srcset="insta-promo-01.webp" type="image/webp">
-          <img src="insta-promo-01.jpg" alt="등원 식기·교구" width="1254" height="1254" loading="lazy" decoding="async">
-        </picture>
-        <div class="look-cap">🍽️ 식판·물병 모음</div>
-      </div>
-      <div class="look-card">
-        <picture>
-          <source srcset="insta-promo-02.webp" type="image/webp">
-          <img src="insta-promo-02.jpg" alt="미술 준비물·화구가방" width="1254" height="1254" loading="lazy" decoding="async">
-        </picture>
-        <div class="look-cap">🎨 미술·교구 세트</div>
-      </div>
-      <div class="look-card">
-        <picture>
-          <source srcset="insta-promo-03.webp" type="image/webp">
-          <img src="insta-promo-03.jpg" alt="낮잠이불·매트" width="1254" height="1254" loading="lazy" decoding="async">
-        </picture>
-        <div class="look-cap">🧸 낮잠·놀이방</div>
-      </div>
+    <section class="lookbook" aria-label="카테고리 바로가기">
+      <button type="button" class="look-card" data-cat="kids">
+        <span class="look-thumb"><picture><source srcset="look-kids.webp" type="image/webp"><img src="look-kids.jpg" alt="아이옷·실내복" width="640" height="640" loading="lazy" decoding="async"></picture></span>
+        <span class="look-cap">👕 아이옷·실내복<span class="n">94개</span></span>
+      </button>
+      <button type="button" class="look-card" data-cat="art">
+        <span class="look-thumb"><picture><source srcset="look-art.webp" type="image/webp"><img src="look-art.jpg" alt="미술·교구 준비물" width="640" height="640" loading="lazy" decoding="async"></picture></span>
+        <span class="look-cap">🎨 미술·교구<span class="n">163개</span></span>
+      </button>
+      <button type="button" class="look-card" data-cat="life">
+        <span class="look-thumb"><picture><source srcset="look-life.webp" type="image/webp"><img src="look-life.jpg" alt="낮잠이불·육아용품" width="640" height="640" loading="lazy" decoding="async"></picture></span>
+        <span class="look-cap">🧸 육아·생활<span class="n">76개</span></span>
+      </button>
+      <button type="button" class="look-card" data-cat="dish">
+        <span class="look-thumb"><picture><source srcset="look-dish.webp" type="image/webp"><img src="look-dish.jpg" alt="식판·물병" width="640" height="640" loading="lazy" decoding="async"></picture></span>
+        <span class="look-cap">🍽️ 식기·물병<span class="n">73개</span></span>
+      </button>
+      <button type="button" class="look-card" data-cat="bundle">
+        <span class="look-thumb tile-warm"><span class="look-emoji">🚚</span></span>
+        <span class="look-cap">🚚 합배송 모음<span class="n">50개</span></span>
+      </button>
+      <button type="button" class="look-card" data-cat="all">
+        <span class="look-thumb tile-accent"><span class="look-emoji">🛍️</span></span>
+        <span class="look-cap">🛍️ 전체 보기<span class="n">406개</span></span>
+      </button>
     </section>
 
     <div class="controls">
@@ -847,6 +899,19 @@ document.getElementById("tabs").addEventListener("click", e => {
   render();
 });
 q.addEventListener("input", render);
+
+// 상단 카테고리 카드 → 해당 탭 필터로 이동
+document.querySelector(".lookbook").addEventListener("click", e => {
+  const card = e.target.closest(".look-card");
+  if (!card) return;
+  const cat = card.dataset.cat;
+  activeCat = cat;
+  q.value = "";
+  document.querySelectorAll(".tab").forEach(b => b.classList.toggle("active", b.dataset.cat === cat));
+  render();
+  document.querySelector(".controls").scrollIntoView({ behavior: "smooth", block: "start" });
+});
+
 render();
 </script>
 </body>
