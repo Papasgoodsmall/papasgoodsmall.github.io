@@ -911,6 +911,28 @@ function esc(s) {
   return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 }
 
+// 🧸 2026-12-12 첫 화면 '아이느낌' 정렬
+// 스마트스토어 스토어홈 자유상품 섹션(아이옷·미술준비물·식기)과 같은 12종을 맨 앞에 두고,
+// 그 뒤로 아이옷 → 캐릭터 식기 → 아이 미술 → 육아·생활 → 사무·문구류 순으로 보여 준다.
+const FEATURED_IDS = ["13929292508", "13933866945", "13933866946", "13934831232", "13940998445", "13940998443", "13940998525", "13929539029", "13940998606", "13940998526", "13931480736", "13929982551"];
+const KID_ART_RE = /(아동|유아|어린이|키즈|초등|미술 준비물|크레파스|색종이|스케치북|클레이|점토|물감|앞치마)/;
+const OFFICE_RE = /(볼펜|매직|형광펜|마카|노트|메모지|연필꽂이|펜꽂이|문구|책꽂이|바스켓|서랍 정리|정리함|파일|클립|사무|서류|화이트보드|연필깎|지도 노트|알림장|공책|수첩|수정테이프)/;
+function screenRank(it) {
+  const f = FEATURED_IDS.indexOf(it.id);
+  if (f >= 0) return f;
+  if (it.cat === "kids") return 100;
+  if (it.cat === "dish") return 200;
+  if (KID_ART_RE.test(it.name)) return 300;
+  if (it.cat === "art" && OFFICE_RE.test(it.name)) return 500;
+  return 400;
+}
+function sortForFirstScreen(list, searching) {
+  if (searching) return list;
+  const pos = new Map(list.map((it, i) => [it, i]));
+  list.sort((a, b) => screenRank(a) - screenRank(b) || pos.get(a) - pos.get(b));
+  return list;
+}
+
 function render() {
   const term = q.value.trim().toLowerCase();
   const list = ITEMS.filter(it => {
@@ -918,8 +940,9 @@ function render() {
     const qOk = !term || it.name.toLowerCase().includes(term) || (it.badge || "").toLowerCase().includes(term);
     return catOk && qOk;
   });
+  sortForFirstScreen(list, term.length > 0);
   countBar.textContent = activeCat === "all" && !term
-    ? `전체 460개 상품`
+    ? `전체 460개 상품 · 🧸 아이 제품부터`
     : `표시 중 ${list.length}개 상품`;
   if (!list.length) {
     grid.innerHTML = `<p class="empty">찾으시는 상품이 없어요. 스토어에서 직접 검색해 보세요 → <a href="https://smartstore.naver.com/papasgoodsmall" target="_blank" rel="noopener">파파스굿즈몰</a></p>`;
